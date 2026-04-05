@@ -1,0 +1,57 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Fustat:wght@700&family=Inter:wght@400;500&family=Leckerli+One&family=Pinyon+Script&display=swap');
+
+@theme {
+  --font-fustat: "Fustat", sans-serif;
+  --font-inter: "Inter", sans-serif;
+  --font-cursive: "Pinyon Script", cursive;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply antialiased text-slate-100 bg-black;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer utilities {
+  .glass-navbar {
+    backdrop-filter: blur(40px);
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 
+      inset 0px 1px 1px 0px rgba(255, 255, 255, 0.15),
+      0px 10px 30px -10px rgba(0, 0, 0, 0.5);
+  }
+
+  .glass-button {
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 
+      inset 0px 1px 1px 0px rgba(255, 255, 255, 0.3),
+      0px 4px 15px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .glass-button:hover {
+    background: rgba(255, 255, 255, 0.15);
+    border-color: rgba(255, 255, 255, 0.4);
+    transform: translateY(-2px);
+  }
+
+  .glass-card {
+    backdrop-filter: blur(20px);
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    box-shadow: inset 0px 1px 1px 0px rgba(255, 255, 255, 0.05);
+  }
+
+  .orb-filter {
+    filter: hue-rotate(-55deg) saturate(250%) brightness(1.2) contrast(1.1);
+  }
+}
